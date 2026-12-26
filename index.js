@@ -5,9 +5,13 @@ let conversionVolumeEl = document.getElementById("conversion-volume-el")
 let conversionMassEl = document.getElementById("conversion-mass-el")
 
 convertBtn.addEventListener("click", function() {
-    convertLength()
-    convertVolume()
-    convertMass()
+    if (inputEl.value > 0) {
+        convertLength()
+        convertVolume()
+        convertMass()
+    } else {
+        console.log("Please enter a number greater than zero.")
+    }
 })
 
 function convertLength() {
